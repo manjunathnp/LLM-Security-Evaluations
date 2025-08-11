@@ -1,0 +1,5 @@
+deepteam
+pandas
+jupyter
+matplotlib
+seaborn
